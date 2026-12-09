@@ -1,1 +1,11 @@
-/*  your css code here. If applicable */
+form{
+display:flex;
+	flex-direction:column;
+	justify-content:left;
+}
+
+input,button,label{
+	width:40%;
+	margin-top:10px;
+}
+
